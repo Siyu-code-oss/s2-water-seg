@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+S2_spatial_v2/run_v2/
+S2_spatial_v2_ext/run_v2_ext/
+S2_spatial_v2_ext/run_v2/
+analysis_output/
+B_D_checks_*/
+*.npy
+*.npz
+*.tif
+*.tiff
+*.pt
+*.pth
+*.log
